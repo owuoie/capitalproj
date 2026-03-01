@@ -1,0 +1,9 @@
+# Generated reports (output of generate_reports.py)
+reports/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
