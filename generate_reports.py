@@ -2433,8 +2433,9 @@ def build_pdf(normalized, pdf_path):
     )))
 
     story.append(Paragraph("Report generated: February 26, 2026", cover_meta_style))
-    story.append(Paragraph("Data source: Classroom Improvement Requests Form",
-                            cover_meta_style))
+    story.append(Paragraph("Data sources:", cover_meta_style))
+    story.append(Paragraph("Classroom Improvement Request Form", cover_meta_style))
+    story.append(Paragraph("Capital Improvement Expenses Spreadsheet", cover_meta_style))
     story.append(Spacer(1, 0.4 * inch))
 
     # Stats table
@@ -2684,7 +2685,10 @@ def build_markdown(normalized, md_path):
     lines.append("Ohio Wesleyan University")
     lines.append("")
     lines.append("Report generated: February 26, 2026")
-    lines.append("Data source: Classroom Improvement Requests Form")
+    lines.append("Data sources:")
+    lines.append("")
+    lines.append("- Classroom Improvement Request Form")
+    lines.append("- Capital Improvement Expenses Spreadsheet")
     lines.append("")
     lines.append("| Metric | Value |")
     lines.append("|---|---|")
@@ -2922,7 +2926,9 @@ ul li .submitter {
 <div class="container">
 <div class="meta">
   Report generated: February 26, 2026<br>
-  Data source: Classroom Improvement Requests Form
+  Data sources:<br>
+  Classroom Improvement Request Form<br>
+  Capital Improvement Expenses Spreadsheet
 </div>
 <table class="stats">""")
 
